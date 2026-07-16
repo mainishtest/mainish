@@ -588,6 +588,15 @@ body {
   color: #444;
 }
 
+.footer-bottom p + p {
+  margin-top: 8px;
+}
+
+.footer-bottom a {
+  color: inherit;
+  text-decoration: underline;
+}
+
 /* ---- SUCCESS STATE ---- */
 .form-success {
   text-align: center;
